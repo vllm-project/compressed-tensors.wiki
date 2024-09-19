@@ -1,1 +1,5 @@
-TODO
+# Compression on Save
+
+# Decompression on Load
+
+![compression_lifecycle](https://github.com/user-attachments/assets/837a9eb2-2f9e-4ba2-a674-bc119557a91f)
